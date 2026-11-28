@@ -10,6 +10,8 @@ Tamamen **yerel** çalışır (hesap yok, internet yok, analitik yok), çerçeve
 > Desktop clothesline sticky-notes app for Windows, built with Flutter. Fully
 > local, frameless, always-on-top. UI is in Turkish.
 
+![Mandal ekran görüntüsü](docs/screenshot.png)
+
 ## Özellikler
 
 - 🧷 **Çamaşır ipi + mandal:** notlar ipte asılı durur, boş alanı sürükleyince
